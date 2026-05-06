@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Run outputs
+results/
+*.jsonl
+case_study_ablation_results.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
